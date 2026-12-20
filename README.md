@@ -60,12 +60,11 @@ The project contains sales data for five products across five months.
 
 ## Project Output
 
-### Screenshot 1 – Basic Analysis and Revenue
+### Screenshot 1 - Basic Analysis and Revenue
 ![Project Output 1](output-1.png)
 
-### Screenshot 2 – Advanced NumPy Operations and Final Report
+### Screenshot 2 - Advanced NumPy Operations and Final Report
 ![Project Output 2](output-2.png)
-
 ## Learning Outcomes
 This project demonstrates practical data analysis using NumPy arrays, vectorized operations, filtering, aggregation, and broadcasting.
 
